@@ -1,0 +1,8 @@
+-- #{ demo
+-- # { list
+READ FROM "ink_python_demo" WHERE amount >= :minimum ORDER BY timestamp NEWEST FIRST LIMIT 10
+-- # }
+-- # { add
+APPEND TO "ink_python_demo" {"customer": :customer, "amount": :amount}
+-- # }
+-- #}

@@ -51,6 +51,10 @@ asyncio.run(main())
 
 Query calls return a `QueryResult` containing columns, JSON rows, row count, and execution time. Append calls return an `AppendResult` with the record ID, BLAKE3 hash, and timestamp.
 
+## Complete example
+
+The [`example/`](example/README.md) directory contains a runnable program, named IQL queries, and setup instructions. It connects to Ink, reads records, appends one, and reads again.
+
 ## Named queries
 
 Query files use nested comment blocks to register statements by name:
