@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Ink data and private keys
+.ink_data/
+*.key
+*.inkkey
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
